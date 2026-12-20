@@ -1,121 +1,113 @@
-<div align="center">
-
-<!-- ANIMATED TYPING HEADER -->
-<a href="https://miweatherapp.lovable.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&width=620&height=80&lines=404henryynotfound;Founder+%26+Lead+Dev+%40+Michigan+Weather+Authority;Tracking+Great+Lakes+skies+%26+building+open+software." alt="Typing Header" />
-</a>
-
-<br><br>
-
-<!-- PROFILE PHOTO -->
-<img src="2026_Henry2.JPEG" width="140" height="140" alt="Henry Green" style="border-radius: 50%; max-width: 100%;" />
-
 # Henry Green
-### Founder & Lead Developer · [Michigan Weather Authority](https://github.com/Michigan-Weather-Authority)
-
-[![Status](https://img.shields.io/badge/SYSTEM_STATUS-Operational-10b981?style=for-the-badge&logo=statuspage&logoColor=white)](https://miweather.hyperping.app/)
-[![MIWeather](https://img.shields.io/badge/WEB_APP-MIWeather-0284c7?style=for-the-badge&logo=cloudflare&logoColor=white)](https://miweatherapp.lovable.app)
-[![Org](https://img.shields.io/badge/ORGANIZATION-Michigan_Weather_Authority-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Michigan-Weather-Authority)
 
 <p align="center">
-  Passionate about Doppler radar telemetry, Great Lakes synoptic meteorology, resilient automation, and full-stack web software.
+  <a href="mailto:greenhenry441@gmail.com"><img height="30" alt="Email" src="https://img.shields.io/badge/Email-0284c7?style=for-the-badge&logo=gmail&logoColor=white"></a>&emsp;
+  <a href="https://miweatherapp.lovable.app"><img height="30" alt="MIWeather" src="https://img.shields.io/badge/Live_App-MIWeather-008080?style=for-the-badge&logo=cloudflare&logoColor=white"></a>&emsp;
+  <a href="https://github.com/Michigan-Weather-Authority"><img height="30" alt="Organization" src="https://img.shields.io/badge/Org-Michigan_Weather_Authority-1e293b?style=for-the-badge&logo=github&logoColor=white"></a>&emsp;
+  <a href="https://miweather.hyperping.app"><img height="30" alt="Status" src="https://img.shields.io/badge/Status-Operational-10b981?style=for-the-badge&logo=statuspage&logoColor=white"></a>
 </p>
 
-</div>
+---
+
+<p>
+  <img align="left" width="130" height="130" src="2026_Henry2.JPEG" alt="Henry Green" style="border-radius: 50%; margin-right: 20px; margin-bottom: 12px;" />
+  <b>Founder & Lead Architect</b> at the <b>Michigan Weather Authority</b>. I design full-stack atmospheric intelligence applications, synoptic telemetry pipelines, and automated monitoring infrastructure for the Great Lakes Basin and North America.<br><br>
+  Focused on real-time Doppler radar analysis, automated NWS emergency polygon mapping, winter snow-day prediction modeling, and high-resilience web systems.
+</p>
+
+<br clear="left" />
 
 ---
 
-### 🕹️ MWA Telemetry Console
+## Selected Projects
 
-<details open>
-<summary><b>Toggle Live Meteorological Terminal</b></summary>
-
-<pre>
-=========================================================================================
- MICHIGAN WEATHER AUTHORITY · MISSION TELEMETRY MONITOR
-=========================================================================================
- [⚡] PRIMARY NODE         : MIWeather (TanStack Start · React 19 · Cloudflare Edge)
- [📡] DATA INGEST         : NWS Active GeoJSON · NDBC Buoys · MDOT Winter Road Cams
- [🤖] AI ANALYSIS         : MIWeather Assistant (Google Gemini Project Engine)
- [🛡️] TELEMETRY WATCHDOG   : Automated Hourly Cron Heartbeats & Synthetic Hyperping Probes
- [🛰️] SYNOPTIC RESEARCH   : North American Atmospheric Intelligence (NAAI)
- [📍] PRIMARY RADAR       : KGRR (Grand Rapids) / KDTW (Detroit) / KMQT (Marquette)
-=========================================================================================
- STATUS: ALL TELEMETRY FEEDS ACTIVE · NWS SYNC: GREEN · ZERO CRITICAL INCIDENTS
-=========================================================================================
-</pre>
-
-</details>
-
----
-
-## 🌩️ Core Operations & Projects
-
-### 🌐 [MIWeather](https://miweatherapp.lovable.app) — *Full-Stack Real-Time Michigan Weather Intelligence*
-* **Live App:** [miweatherapp.lovable.app](https://miweatherapp.lovable.app)
-* **Real-time Radar & Alerts:** Live NWS active warning, watch, and advisory polygon mapping with marine zones.
-* **Great Lakes Hub:** Real-time buoy wind, wave heights, depth points, and vessel history.
-* **Snow Hub & Snow Day Predictor:** Regional winter telemetry and school closing probability models.
-* **Aviation Weather:** Statewide METAR/TAF flight condition portal.
-* **Spotter Network:** SKYWARN® verification queue and triage dispatch.
-
-### 🛰️ [NAAI Engine](https://github.com/Michigan-Weather-Authority/northamerican-atmospheric-intel) — *North American Atmospheric Intelligence*
-* **Repository:** [Michigan-Weather-Authority/northamerican-atmospheric-intel](https://github.com/Michigan-Weather-Authority/northamerican-atmospheric-intel)
-* **Data Pipelines:** Open-access meteorological ingestion across the Great Lakes Basin.
-* **Automated Archival:** High-frequency sensor streams and synoptic verification tools.
-
-> 💡 *Check out my other pinned repositories for tools, experimental builds, and open-source contributions!*
-
----
-
-## 🛠️ Atmospheric Tech Stack
-
-| Domain | Technologies & Protocols |
-| :--- | :--- |
-| **Frontend Frameworks** | `TypeScript` · `JavaScript` · `React 19` · `TanStack Start` · `TanStack Router` · `Tailwind CSS` · `Vite` |
-| **Backend & Ingest** | `PostgreSQL (Lovable Cloud)` · `Cloudflare Workers` · `Python` · `NWS GeoJSON Feeds` · `REST APIs` |
-| **DevOps & Automation** | `GitHub Actions` · `Cron Heartbeats` · `Hyperping Synthetic Probes` · `Dependabot` · `PR Gates` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 MIWeather</h3>
+      <p>Full-stack Michigan meteorological web application delivering real-time NWS active warning and watch polygons, Great Lakes marine buoy conditions, regional snow day predictions, and statewide aviation METAR/TAF reports.</p>
+      <p><strong>Technology used</strong><br>
+        <code>React 19</code> <code>TanStack Start</code> <code>TanStack Router</code> <code>Tailwind CSS</code> <code>PostgreSQL</code> <code>Cloudflare Edge</code>
+      </p>
+      <p><strong>Live deployment</strong> · <a href="https://miweatherapp.lovable.app">miweatherapp.lovable.app</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛰️ NAAI Engine</h3>
+      <p>North American Atmospheric Intelligence provides open-access data pipelines, synoptic-scale modeling tools, and high-frequency atmospheric sensor streams across the Great Lakes and North American continent.</p>
+      <p><strong>Technology used</strong><br>
+        <code>Python</code> <code>REST APIs</code> <code>GeoJSON</code> <code>NWS Data Mesh</code> <code>GitHub Actions</code>
+      </p>
+      <p><strong>Repository</strong> · <a href="https://github.com/Michigan-Weather-Authority/northamerican-atmospheric-intel">NAAI Intel Engine</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 MIWeather Assistant</h3>
+      <p>Conversational meteorological AI providing hyper-local Michigan storm breakdowns, spotter guidance, and live atmospheric queries powered by Google Gemini server functions without exposing live API keys.</p>
+      <p><strong>Technology used</strong><br>
+        <code>Google Gemini API</code> <code>TanStack Server Functions</code> <code>TypeScript</code> <code>Prompt Engineering</code>
+      </p>
+      <p><strong>Live feature</strong> · <a href="https://miweatherapp.lovable.app/ai">MIWeather Assistant Portal</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Telemetry & Heartbeat Watchdog</h3>
+      <p>Automated reliability monitoring using hourly cron heartbeats, external synthetic Hyperping probes, daily repository tarball archiving, and automated PR gate validation.</p>
+      <p><strong>Technology used</strong><br>
+        <code>GitHub Actions</code> <code>Hyperping</code> <code>Bash</code> <code>Cron Heartbeats</code> <code>Dependabot</code>
+      </p>
+      <p><strong>Public telemetry</strong> · <a href="https://miweather.hyperping.app">miweather.hyperping.app</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🖥️ Workstation & Field Rig
+## Areas of Focus
 
-<details>
-<summary><b>Click to expand hardware & field equipment list</b></summary>
-
-* **Development Machine:** High-throughput workstation optimized for continuous Vite builds and data streaming.
-* **Radar Monitoring:** Dual-screen setup running level-2 radar feeds and NWS chat gateways.
-* **Telemetry Testing:** Automated GitHub Actions runners verifying hourly NWS API responses.
-* **Field Gear:** Handheld anemometer, mobile weather radio monitor, and SKYWARN field notebook.
-
-</details>
+- **Full-stack meteorological engineering** — Build high-throughput weather applications with TanStack Start, React 19, and server functions.
+- **Synoptic telemetry & data ingest** — Process real-time NWS GeoJSON alerts, NOAA NDBC buoy sensors, and MDOT winter road conditions.
+- **Atmospheric intelligence & AI** — Ground conversational AI with real meteorological telemetry and SKYWARN spotter validation queues.
+- **Resilient CI/CD & automation** — Maintain hourly cron healthchecks, synthetic status monitors, and automated PR security scans.
 
 ---
 
-## 📊 Live Activity & Contributions
+## Technical Skills
+
+### Core Languages
+<p>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" alt="Languages" /></a>
+</p>
+
+### Frontend & Frameworks
+<p>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend Tools" /></a>
+</p>
+
+### Backend, Database & Cloud
+<p>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres,cloudflare,postman&theme=dark" alt="Backend & Cloud" /></a>
+</p>
+
+### DevOps, CI/CD & Automation
+<p>
+  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions,git,github&theme=dark" alt="DevOps & Tools" /></a>
+</p>
+
+---
+
+## Activity & Coding
 
 <div align="center">
 
-<a href="https://github.com/404henryynotfound">
-  <img src="https://github-readme-stats.vercel.app/api?username=404henryynotfound&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Henry's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=404henryynotfound&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+<a href="https://github.com/404henryyynotfound">
+  <img src="https://github-readme-stats.vercel.app/api?username=404henryyynotfound&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Henry's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=404henryyynotfound&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
 </a>
 
 </div>
 
 ---
 
-## 📬 Communications & Inquiries
-
 <div align="center">
-
-[![Email Me](https://img.shields.io/badge/DIRECT_EMAIL-greenhenry441%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:greenhenry441@gmail.com)
-[![MWA Org](https://img.shields.io/badge/GITHUB_ORG-Michigan_Weather_Authority-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Michigan-Weather-Authority)
-[![Status](https://img.shields.io/badge/SYSTEM_STATUS-Hyperping_Dashboard-059669?style=for-the-badge&logo=statuspage&logoColor=white)](https://miweather.hyperping.app)
-
-<br>
-
-<sub>*Operational meteorological development for Michigan and the Great Lakes basin.*</sub>  
-<sub>© 2026 Henry Green · Michigan Weather Authority</sub>
-
+  <sub>© 2026 Henry Green · Founder & Lead Developer, Michigan Weather Authority</sub>
 </div>
