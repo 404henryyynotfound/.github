@@ -9,8 +9,8 @@
 
 ---
 
-<p>
-  <img align="left" width="130" height="130" src="2026_Henry2.JPEG" alt="Henry Green" style="border-radius: 50%; margin-right: 20px; margin-bottom: 12px;" />
+ <p>
+  <img align="left" width="125" src="https://github.com/404henryyynotfound.png" alt="Henry Green" />
   <b>Founder & Lead Architect</b> at the <b>Michigan Weather Authority</b>. I design full-stack atmospheric intelligence applications, synoptic telemetry pipelines, and automated monitoring infrastructure for the Great Lakes Basin and North America.<br><br>
   Focused on real-time Doppler radar analysis, automated NWS emergency polygon mapping, winter snow-day prediction modeling, and high-resilience web systems.
 </p>
