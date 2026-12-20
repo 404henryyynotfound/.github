@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile.jpg" width="160" height="160" style="border-radius: 50%; object-fit: cover; border: 3px solid #0284c7;" alt="Henry Green" />
+<img src="356464971.jpg" width="160" height="160" style="border-radius: 50%; object-fit: cover; border: 3px solid #0284c7;" alt="Henry Green" />
 
 # Hi, I'm Henry 👋
 ### Founder & Lead Developer · Michigan Weather Authority
