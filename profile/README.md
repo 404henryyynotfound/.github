@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="2026_Henry2.JPEG" width="160" height="160" style="border-radius: 50%; object-fit: cover; border: 3px solid #0284c7;" alt="Henry Green" />
+<img src="2026_Henry2.JPEG" style="border-radius: 50%; object-fit: cover; border: 3px solid #0284c7;" alt="Henry Green" />
 
 # Hi, I'm Henry 👋
 ### Founder & Lead Developer · Michigan Weather Authority
